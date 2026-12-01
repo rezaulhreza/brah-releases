@@ -1,9 +1,9 @@
 <p align="center"><img src="media/logo.png" width="112" alt="Brah's icon: a cursor giving you the side-eye"></p>
 
-<h1 align="center">Brah: a voice AI assistant for your Mac that sees your screen</h1>
+<h1 align="center">Brah AI: a voice assistant for your Mac that sees your screen</h1>
 
 <p align="center">
-  Ask about anything on your screen. Brah answers out loud and points at the thing with its own cursor.<br>
+  Ask about anything on your screen. Brah AI answers out loud and points at the thing with its own cursor.<br>
   Ask it to do the job, and it clicks and types for you.
 </p>
 
@@ -100,7 +100,7 @@ The full detail: [privacy policy](https://brah.ferrolo.com/privacy) and
 
 ## Questions
 
-**Is Brah a ChatGPT or Claude app?** No. Brah is a separate Mac app that uses the Claude, ChatGPT,
+**Is Brah AI a ChatGPT or Claude app?** No. Brah is a separate Mac app that uses the Claude, ChatGPT,
 Hermes or local model you already have.
 
 **Can Brah send, pay or delete without asking?** In Auto mode, Brah asks before risky steps like
